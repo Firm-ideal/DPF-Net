@@ -1,0 +1,697 @@
+{
+  "stations": [
+    {
+      "station": "pp1",
+      "location": "CC Germany Saxony",
+      "pos_lat": 51.1,
+      "pos_long": 13.4,
+      "capacity_w": 122600.0,
+      "date_range": [
+        "2019-10-01T00:00",
+        "2020-10-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 33,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35111,
+      "weather_flagged_ages_1_to_14": 6872,
+      "max_power_over_cap": 0.8822022838499184,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        23281,
+        2978,
+        3363
+      ],
+      "test_retention_96_48_pct": 97.02827466820543,
+      "window_counts_96_16": [
+        23602,
+        3074,
+        3395
+      ],
+      "qualification_96_48": true,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 8,
+          "history": 95,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 3363,
+          "valid_16step_target_count": 3363,
+          "mean_power_kw": 17.25209050698781,
+          "std_power_kw": 25.119252395488697,
+          "mean_4h_range_kw": 22.909560114976703,
+          "daytime_window_share": 0.6818316978887897
+        },
+        "dropped_all": {
+          "count": 103,
+          "valid_16step_target_count": 103,
+          "mean_power_kw": 25.604102548543693,
+          "std_power_kw": 30.814104494819016,
+          "mean_4h_range_kw": 26.43723300970873,
+          "daytime_window_share": 0.7087378640776699
+        }
+      },
+      "selection_status": "Selected (Main 3-station: CC Germany Saxony representative)"
+    },
+    {
+      "station": "pp2",
+      "location": "CC Germany Thuringia",
+      "pos_lat": 50.9,
+      "pos_long": 10.9,
+      "capacity_w": 999840.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 2790,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 34013,
+      "weather_flagged_ages_1_to_14": 17813,
+      "max_power_over_cap": 0.9535522350242706,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        10160,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        11156,
+        0,
+        0
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 834,
+          "history": 2632,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 230.65684882910173,
+          "std_power_kw": 304.69999669493154,
+          "mean_4h_range_kw": 264.49708415079823,
+          "daytime_window_share": 0.7365839584535487
+        }
+      },
+      "selection_status": "Excluded: insufficient 96+48 windows [10160, 0, 0] (< 1000/100/100)"
+    },
+    {
+      "station": "pp3",
+      "location": "SW Germany Baden-Württemberg",
+      "pos_lat": 47.6,
+      "pos_long": 8.3,
+      "capacity_w": 36000.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 184,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35040,
+      "weather_flagged_ages_1_to_14": 17813,
+      "max_power_over_cap": 0.9235370370370372,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        18922,
+        3180,
+        1980
+      ],
+      "test_retention_96_48_pct": 57.12637045585689,
+      "window_counts_96_16": [
+        19665,
+        3244,
+        2052
+      ],
+      "qualification_96_48": true,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 838,
+          "history": 624,
+          "target_power": 24
+        },
+        "retained": {
+          "count": 1980,
+          "valid_16step_target_count": 1980,
+          "mean_power_kw": 6.942272106481482,
+          "std_power_kw": 8.81685988233946,
+          "mean_4h_range_kw": 7.939997474747474,
+          "daytime_window_share": 0.7212121212121212
+        },
+        "dropped_all": {
+          "count": 1486,
+          "valid_16step_target_count": 1486,
+          "mean_power_kw": 6.6852403544190215,
+          "std_power_kw": 8.85478486750042,
+          "mean_4h_range_kw": 6.97026155226559,
+          "daytime_window_share": 0.6904441453566622
+        }
+      },
+      "selection_status": "Selected (Main 3-station: SW Germany Baden-Wuerttemberg representative)"
+    },
+    {
+      "station": "pp4",
+      "location": "SE Germany Baden-Württemberg",
+      "pos_lat": 47.7,
+      "pos_long": 9.1,
+      "capacity_w": 11045.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 140,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35025,
+      "weather_flagged_ages_1_to_14": 17841,
+      "max_power_over_cap": 0.7708465368945224,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        15666,
+        2609,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        17074,
+        2737,
+        58
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 838,
+          "history": 2538,
+          "target_power": 90
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 1.759603800009617,
+          "std_power_kw": 2.1898638735078215,
+          "mean_4h_range_kw": 1.8340087516830161,
+          "daytime_window_share": 0.7114829774956722
+        }
+      },
+      "selection_status": "Excluded: insufficient 96+48 windows [15666, 2609, 0] (< 1000/100/100)"
+    },
+    {
+      "station": "pp5",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.0,
+      "pos_long": 8.8,
+      "capacity_w": 56390.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 7938,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 29517,
+      "weather_flagged_ages_1_to_14": 17799,
+      "max_power_over_cap": 0.8537329313708104,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        5278,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        5566,
+        0,
+        40
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 838,
+          "history": 2556,
+          "target_power": 72
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 10.486067170369303,
+          "std_power_kw": 13.719115360284274,
+          "mean_4h_range_kw": 12.811789382573572,
+          "daytime_window_share": 0.7250432775533756
+        }
+      },
+      "selection_status": "Excluded: insufficient 96+48 windows [5278, 0, 0] (< 1000/100/100)"
+    },
+    {
+      "station": "pp6",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.1,
+      "pos_long": 8.8,
+      "capacity_w": 162000.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 265,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35043,
+      "weather_flagged_ages_1_to_14": 17785,
+      "max_power_over_cap": 0.8071008230452674,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        21142,
+        3468,
+        2100
+      ],
+      "test_retention_96_48_pct": 60.58857472590883,
+      "window_counts_96_16": [
+        21567,
+        3468,
+        2164
+      ],
+      "qualification_96_48": true,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 838,
+          "history": 528,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 2100,
+          "valid_16step_target_count": 2100,
+          "mean_power_kw": 31.249964880952383,
+          "std_power_kw": 38.54212958140488,
+          "mean_4h_range_kw": 37.30208523809524,
+          "daytime_window_share": 0.7604761904761905
+        },
+        "dropped_all": {
+          "count": 1366,
+          "valid_16step_target_count": 1366,
+          "mean_power_kw": 30.754638131405564,
+          "std_power_kw": 39.840649340843676,
+          "mean_4h_range_kw": 33.92028965348951,
+          "daytime_window_share": 0.7379209370424598
+        }
+      },
+      "selection_status": "Selected (Main 3-station: CS Germany representative, min ID in group)"
+    },
+    {
+      "station": "pp7",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.1,
+      "pos_long": 8.8,
+      "capacity_w": 252450.0,
+      "date_range": [
+        "2019-11-01T00:00",
+        "2020-11-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 14,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35128,
+      "weather_flagged_ages_1_to_14": 7680,
+      "max_power_over_cap": 0.86086617812108,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        24745,
+        3369,
+        2790
+      ],
+      "test_retention_96_48_pct": 80.49624927870744,
+      "window_counts_96_16": [
+        24810,
+        3401,
+        2822
+      ],
+      "qualification_96_48": true,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 676,
+          "history": 0,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 2790,
+          "valid_16step_target_count": 2790,
+          "mean_power_kw": 18.506484595280767,
+          "std_power_kw": 31.386970454117677,
+          "mean_4h_range_kw": 30.94611636798088,
+          "daytime_window_share": 0.6476702508960573
+        },
+        "dropped_all": {
+          "count": 676,
+          "valid_16step_target_count": 676,
+          "mean_power_kw": 14.338973711785009,
+          "std_power_kw": 26.254364704053977,
+          "mean_4h_range_kw": 24.48138214990138,
+          "daytime_window_share": 0.599112426035503
+        }
+      },
+      "selection_status": "Qualified same-coord CS backup (added in P2 5-station expansion)"
+    },
+    {
+      "station": "pp8",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.1,
+      "pos_long": 8.8,
+      "capacity_w": 30030.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 84,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35105,
+      "weather_flagged_ages_1_to_14": 17813,
+      "max_power_over_cap": 0.9378510378510378,
+      "scale_guard_pass": true,
+      "window_counts_96_48": [
+        21405,
+        3468,
+        1952
+      ],
+      "test_retention_96_48_pct": 56.318522792844774,
+      "window_counts_96_16": [
+        21757,
+        3468,
+        2048
+      ],
+      "qualification_96_48": true,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 842,
+          "history": 624,
+          "target_power": 48
+        },
+        "retained": {
+          "count": 1952,
+          "valid_16step_target_count": 1952,
+          "mean_power_kw": 6.3311723659494525,
+          "std_power_kw": 8.26934841419812,
+          "mean_4h_range_kw": 8.14207462431694,
+          "daytime_window_share": 0.7264344262295082
+        },
+        "dropped_all": {
+          "count": 1514,
+          "valid_16step_target_count": 1514,
+          "mean_power_kw": 5.954220153566711,
+          "std_power_kw": 8.568292682582465,
+          "mean_4h_range_kw": 7.310788859533247,
+          "daytime_window_share": 0.6816380449141347
+        }
+      },
+      "selection_status": "Qualified same-coord CS backup (added in P2 5-station expansion)"
+    },
+    {
+      "station": "pp9",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.2,
+      "pos_long": 8.8,
+      "capacity_w": 75900.0,
+      "date_range": [
+        "2019-11-01T00:00",
+        "2020-11-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 23,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 35125,
+      "weather_flagged_ages_1_to_14": 7623,
+      "max_power_over_cap": 7010.672187088274,
+      "scale_guard_pass": false,
+      "window_counts_96_48": [
+        24511,
+        3222,
+        2646
+      ],
+      "test_retention_96_48_pct": 76.34160415464513,
+      "window_counts_96_16": [
+        24607,
+        3286,
+        2710
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 676,
+          "history": 96,
+          "target_power": 48
+        },
+        "retained": {
+          "count": 2646,
+          "valid_16step_target_count": 2646,
+          "mean_power_kw": 5.437419595616023,
+          "std_power_kw": 9.149998439698676,
+          "mean_4h_range_kw": 9.209900856638953,
+          "daytime_window_share": 0.6500377928949358
+        },
+        "dropped_all": {
+          "count": 820,
+          "valid_16step_target_count": 820,
+          "mean_power_kw": 4.049228480691056,
+          "std_power_kw": 7.3169960323034715,
+          "mean_4h_range_kw": 6.887214634146341,
+          "daytime_window_share": 0.6
+        }
+      },
+      "selection_status": "Excluded: failed scale guard (max_power/cap=7010.67x > 10x)"
+    },
+    {
+      "station": "pp10",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 47.9,
+      "pos_long": 8.5,
+      "capacity_w": 909300.0,
+      "date_range": [
+        "2019-05-01T00:00",
+        "2020-05-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 70333,
+      "raw_power_extrapolated": 70273,
+      "clean_15m_power_bins": 0,
+      "weather_flagged_ages_1_to_14": 17813,
+      "max_power_over_cap": 0.7321698009457824,
+      "scale_guard_pass": false,
+      "window_counts_96_48": [
+        0,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        0,
+        0,
+        0
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 838,
+          "history": 2628,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 148.94014574918253,
+          "std_power_kw": 201.09703441579936,
+          "mean_4h_range_kw": 172.4095692440854,
+          "daytime_window_share": 0.7279284477784189
+        }
+      },
+      "selection_status": "Excluded: zero clean 96+48 windows across splits"
+    },
+    {
+      "station": "pp11",
+      "location": "SS Germany Baden-Württemberg",
+      "pos_lat": 47.9,
+      "pos_long": 8.5,
+      "capacity_w": 672600.0,
+      "date_range": [
+        "2019-03-01T00:00",
+        "2020-03-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 53796,
+      "raw_power_extrapolated": 52704,
+      "clean_15m_power_bins": 0,
+      "weather_flagged_ages_1_to_14": 31023,
+      "max_power_over_cap": 0.6660196748934483,
+      "scale_guard_pass": false,
+      "window_counts_96_48": [
+        0,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        0,
+        0,
+        0
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 4,
+          "history": 3462,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 40.45855857797172,
+          "std_power_kw": 83.0829957766494,
+          "mean_4h_range_kw": 72.90991753221775,
+          "daytime_window_share": 0.6105020196191575
+        }
+      },
+      "selection_status": "Excluded: zero clean 96+48 windows across splits (clean_15m_power_bins=0; all 5m power rows interpolated/extrapolated)"
+    },
+    {
+      "station": "pp12",
+      "location": "SW Germany Baden-Württemberg",
+      "pos_lat": 47.6,
+      "pos_long": 8.2,
+      "capacity_w": 655280.0,
+      "date_range": [
+        "2019-11-01T00:00",
+        "2020-11-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 2282,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 33800,
+      "weather_flagged_ages_1_to_14": 6953,
+      "max_power_over_cap": 3277.200047308021,
+      "scale_guard_pass": false,
+      "window_counts_96_48": [
+        0,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        0,
+        0,
+        0
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 676,
+          "history": 2790,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 51.61408266613772,
+          "std_power_kw": 102.25783471816236,
+          "mean_4h_range_kw": 92.81410425081748,
+          "daytime_window_share": 0.6231967686093479
+        }
+      },
+      "selection_status": "Excluded: zero clean 96+48 windows across splits"
+    },
+    {
+      "station": "pp15",
+      "location": "CS Germany Baden-Württemberg",
+      "pos_lat": 48.2,
+      "pos_long": 8.8,
+      "capacity_w": 834900.0,
+      "date_range": [
+        "2019-12-01T00:00",
+        "2020-12-01T00:00"
+      ],
+      "raw_power_rows": 105408,
+      "power_duplicate_rows_dropped": 0,
+      "raw_power_interpolated": 11123,
+      "raw_power_extrapolated": 0,
+      "clean_15m_power_bins": 31350,
+      "weather_flagged_ages_1_to_14": 6257,
+      "max_power_over_cap": 38.79250728630175,
+      "scale_guard_pass": false,
+      "window_counts_96_48": [
+        22468,
+        0,
+        0
+      ],
+      "test_retention_96_48_pct": 0.0,
+      "window_counts_96_16": [
+        22564,
+        0,
+        0
+      ],
+      "qualification_96_48": false,
+      "test_difficulty_96_48": {
+        "candidate_test": 3466,
+        "dropped_reasons": {
+          "forecast_endpoints": 702,
+          "history": 2764,
+          "target_power": 0
+        },
+        "retained": {
+          "count": 0
+        },
+        "dropped_all": {
+          "count": 3466,
+          "valid_16step_target_count": 3466,
+          "mean_power_kw": 62.55950945494325,
+          "std_power_kw": 344.31800916622745,
+          "mean_4h_range_kw": 200.95830428928633,
+          "daytime_window_share": 0.7132140796306982
+        }
+      },
+      "selection_status": "Excluded: failed scale guard (max_power/cap=38.79x > 10x)"
+    }
+  ]
+}

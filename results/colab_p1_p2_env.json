@@ -1,0 +1,14 @@
+{
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92800,
+  "gpu_name": "NVIDIA L4",
+  "numpy_version": "2.4.6",
+  "lightgbm_version": "4.6.0",
+  "allow_tf32_matmul": false,
+  "allow_tf32_cudnn": false,
+  "workers": 10,
+  "total_wall_seconds": 2850.360454043999
+}

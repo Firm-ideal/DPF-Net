@@ -1,0 +1,170 @@
+{
+  "env": {
+    "python_version": "3.9.7",
+    "lightgbm_version": "4.6.0",
+    "numpy_version": "2.0.2",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "num_threads_inference": 1,
+    "protocol": "3 rounds x (20 warmup + 200 timed reps), median"
+  },
+  "records": [
+    {
+      "source": "PVOD",
+      "station": "station00",
+      "n_features": 260,
+      "n_train": 22591,
+      "n_val": 2843,
+      "n_test": 2842,
+      "mse_z": 0.14761249186998548,
+      "mae_z": 0.18926451640711897,
+      "colab_ref_mse_z": 0.14761249186998546,
+      "colab_ref_mae_z": 0.18926451640711897,
+      "abs_diff_vs_colab_mse_z": 2.7755575615628914e-17,
+      "abs_diff_vs_colab_mae_z": 0.0,
+      "best_iters_per_horizon": [
+        100,
+        105,
+        88,
+        93,
+        107,
+        126,
+        164,
+        124,
+        139,
+        88,
+        86,
+        98,
+        84,
+        88,
+        64,
+        53
+      ],
+      "best_iters_mean": 100.4375,
+      "total_trees_16h": 1607,
+      "total_leaves_16h": 49817,
+      "serialized_text_bytes": 4995626,
+      "serialized_text_kb": 4878.541015625,
+      "serialized_text_mb": 4.764200210571289,
+      "dpf_net_fp32_param_bytes": 35540,
+      "dpf_net_fp32_param_kb": 34.70703125,
+      "size_ratio_lgb_over_dpf_fp32": 140.56347777152504,
+      "latency_cpu_1thread": {
+        "B1": {
+          "pure_predict": {
+            "med_ms": 0.6401499999988403,
+            "p95_ms": 1.0913999999999646,
+            "throughput_sps": 1562.1338748759067
+          },
+          "feat_construct": {
+            "med_ms": 0.05840000000034706,
+            "p95_ms": 0.10239999999583915
+          },
+          "end_to_end": {
+            "med_ms": 0.8666500000025223,
+            "p95_ms": 1.7193999999989273,
+            "throughput_sps": 1153.8683436186345
+          }
+        },
+        "B64": {
+          "pure_predict": {
+            "med_ms": 5.940449999997099,
+            "p95_ms": 7.750899999997785,
+            "throughput_sps": 10773.594593007474
+          },
+          "feat_construct": {
+            "med_ms": 0.6021000000018262,
+            "p95_ms": 1.1531000000033487
+          },
+          "end_to_end": {
+            "med_ms": 8.517899999997525,
+            "p95_ms": 10.892499999997085,
+            "throughput_sps": 7513.589030162199
+          }
+        }
+      },
+      "speedup_dpf_folded1_over_lgb_pure_b1": 3.60140646975935,
+      "speedup_dpf_folded1_over_lgb_pure_b64": 16.050932180482192,
+      "speedup_dpf_folded1_over_lgb_e2e_b1": 4.875668073157352,
+      "speedup_dpf_folded1_over_lgb_e2e_b64": 23.01513104565417
+    },
+    {
+      "source": "SolarDB",
+      "station": "pp1",
+      "n_features": 336,
+      "n_train": 23281,
+      "n_val": 2978,
+      "n_test": 3363,
+      "mse_z": 0.12731746625878232,
+      "mae_z": 0.18096521858013528,
+      "colab_ref_mse_z": 0.12731746625878232,
+      "colab_ref_mae_z": 0.18096521858013528,
+      "abs_diff_vs_colab_mse_z": 0.0,
+      "abs_diff_vs_colab_mae_z": 0.0,
+      "best_iters_per_horizon": [
+        89,
+        79,
+        104,
+        80,
+        72,
+        66,
+        68,
+        83,
+        87,
+        74,
+        122,
+        130,
+        87,
+        171,
+        99,
+        123
+      ],
+      "best_iters_mean": 95.875,
+      "total_trees_16h": 1534,
+      "total_leaves_16h": 47554,
+      "serialized_text_bytes": 4856130,
+      "serialized_text_kb": 4742.314453125,
+      "serialized_text_mb": 4.631166458129883,
+      "dpf_net_fp32_param_bytes": 40656,
+      "dpf_net_fp32_param_kb": 39.703125,
+      "size_ratio_lgb_over_dpf_fp32": 119.4443624557261,
+      "latency_cpu_1thread": {
+        "B1": {
+          "pure_predict": {
+            "med_ms": 0.862799999993058,
+            "p95_ms": 1.530200000004811,
+            "throughput_sps": 1159.0171534631963
+          },
+          "feat_construct": {
+            "med_ms": 0.05860000000268428,
+            "p95_ms": 0.10830000000794371
+          },
+          "end_to_end": {
+            "med_ms": 1.0274500000022613,
+            "p95_ms": 2.0663000000098464,
+            "throughput_sps": 973.2833714514567
+          }
+        },
+        "B64": {
+          "pure_predict": {
+            "med_ms": 5.591649999999504,
+            "p95_ms": 8.774000000002502,
+            "throughput_sps": 11445.63769191664
+          },
+          "feat_construct": {
+            "med_ms": 0.4831999999979075,
+            "p95_ms": 0.935099999992417
+          },
+          "end_to_end": {
+            "med_ms": 8.043100000001857,
+            "p95_ms": 10.314100000002213,
+            "throughput_sps": 7957.13095696749
+          }
+        }
+      },
+      "speedup_dpf_folded1_over_lgb_pure_b1": 4.2968127489693915,
+      "speedup_dpf_folded1_over_lgb_pure_b64": 15.116653149465371,
+      "speedup_dpf_folded1_over_lgb_e2e_b1": 5.116782868537133,
+      "speedup_dpf_folded1_over_lgb_e2e_b64": 21.743984860730514
+    }
+  ]
+}

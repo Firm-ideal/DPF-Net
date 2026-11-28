@@ -1,0 +1,844 @@
+{
+  "blocks": [
+    {
+      "source": "PVOD",
+      "block_days": 1,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 37,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.002794202591521633,
+          "ci95": [
+            0.001663910536443569,
+            0.0039649632212971665
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.002125334378044519,
+          "ci95": [
+            0.0008263783809711885,
+            0.003515077609782034
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0024784461247570055,
+          "ci95": [
+            0.0005599053161954914,
+            0.004359110824653116
+          ],
+          "excludes_zero": true
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0028848062328488966,
+          "ci95": [
+            1.5184629895186256e-06,
+            0.005555997607391748
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": -0.0005119490755371159,
+          "ci95": [
+            -0.0022862870019126425,
+            0.001271673226351726
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.020104131403751307,
+          "ci95": [
+            0.014620058560191383,
+            0.025787324377571547
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.005776255250444701,
+          "ci95": [
+            0.0028485348069073857,
+            0.008830782703232553
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.020490702677304545,
+          "ci95": [
+            0.015902385352897272,
+            0.025199048357023263
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0031085255371490206,
+          "ci95": [
+            0.002134278540495217,
+            0.004136564146910879
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0027501581500063432,
+          "ci95": [
+            0.001759670948790381,
+            0.003801167886482373
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0005669904492027755,
+          "ci95": [
+            -0.0009959454933182634,
+            0.0020763190914896905
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0034405952861347733,
+          "ci95": [
+            0.0008460298097653266,
+            0.006106829281052363
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0023156559465968285,
+          "ci95": [
+            0.0010961925457193885,
+            0.003499946554400422
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.02603167160486261,
+          "ci95": [
+            0.02137048108647329,
+            0.03037112527433721
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.003912866752155325,
+          "ci95": [
+            0.0019278521800024776,
+            0.006047847208673415
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.02454709348944753,
+          "ci95": [
+            0.0203168327593688,
+            0.028449005055715036
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "PVOD",
+      "block_days": 3,
+      "draws": 2000,
+      "rejected": 18,
+      "rejection_rate": 0.008919722497522299,
+      "calendar_days": 37,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.002794202591521633,
+          "ci95": [
+            0.0018523717149086238,
+            0.0037120800950684097
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.002125334378044519,
+          "ci95": [
+            0.0010912147869607425,
+            0.003273147925275939
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0024784461247570055,
+          "ci95": [
+            0.000706274072246222,
+            0.00469486875767245
+          ],
+          "excludes_zero": true
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0028848062328488966,
+          "ci95": [
+            -0.0006962578757973181,
+            0.006114169286636128
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": -0.0005119490755371159,
+          "ci95": [
+            -0.002771924253455296,
+            0.0015172276513199304
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.020104131403751307,
+          "ci95": [
+            0.014687566727659201,
+            0.026237116118571012
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.005776255250444701,
+          "ci95": [
+            0.0017161157057723412,
+            0.010122489201836768
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.020490702677304545,
+          "ci95": [
+            0.015583009839307823,
+            0.026238884410172428
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0031085255371490206,
+          "ci95": [
+            0.0021249859176330184,
+            0.0040953513189931744
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0027501581500063432,
+          "ci95": [
+            0.0017796859340984481,
+            0.003735605140657815
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0005669904492027755,
+          "ci95": [
+            -0.0008915385391360185,
+            0.002237981793302126
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0034405952861347733,
+          "ci95": [
+            0.0005217556364058032,
+            0.006361311972795052
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0023156559465968285,
+          "ci95": [
+            0.0008741332553666235,
+            0.0036780752031537202
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.02603167160486261,
+          "ci95": [
+            0.021133240011271173,
+            0.031204781257279834
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.003912866752155325,
+          "ci95": [
+            0.0016686489811120573,
+            0.006291394011877362
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.02454709348944753,
+          "ci95": [
+            0.02005524450906493,
+            0.02888352182275453
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "PVOD",
+      "block_days": 7,
+      "draws": 2000,
+      "rejected": 216,
+      "rejection_rate": 0.09747292418772563,
+      "calendar_days": 37,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.002794202591521633,
+          "ci95": [
+            0.0018920026224302528,
+            0.0034849659887621815
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.002125334378044519,
+          "ci95": [
+            0.0014241509475739849,
+            0.0030311635390135147
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0024784461247570055,
+          "ci95": [
+            0.0011803066390763076,
+            0.004577950768642007
+          ],
+          "excludes_zero": true
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0028848062328488966,
+          "ci95": [
+            -0.001560079120253182,
+            0.005713546788312547
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": -0.0005119490755371159,
+          "ci95": [
+            -0.002711341653934167,
+            0.0018403463182514123
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.020104131403751307,
+          "ci95": [
+            0.01633229433285906,
+            0.02471862468902242
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.005776255250444701,
+          "ci95": [
+            0.001084916264713618,
+            0.009136611107424671
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.020490702677304545,
+          "ci95": [
+            0.017012417928049667,
+            0.025067749081411028
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0031085255371490206,
+          "ci95": [
+            0.002103694747116579,
+            0.0038686845586117
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0027501581500063432,
+          "ci95": [
+            0.0018019768620311425,
+            0.003602864620862131
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0005669904492027755,
+          "ci95": [
+            -0.0007337361957312708,
+            0.002253670186753855
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.0034405952861347733,
+          "ci95": [
+            -7.273638401437964e-05,
+            0.006052334871416624
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0023156559465968285,
+          "ci95": [
+            0.0008910474075986337,
+            0.003949226740888884
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.02603167160486261,
+          "ci95": [
+            0.02212071688702102,
+            0.0304689889691459
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.003912866752155325,
+          "ci95": [
+            0.0013549268047285984,
+            0.005707217746005625
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.02454709348944753,
+          "ci95": [
+            0.021029914997702022,
+            0.029388977695460977
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 1,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 190,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0009578373943600338,
+          "ci95": [
+            8.134198213562155e-06,
+            0.0018739149647405608
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.001134616164423119,
+          "ci95": [
+            -0.00010578578003761634,
+            0.002385894209571611
+          ],
+          "excludes_zero": false
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0029770154608173005,
+          "ci95": [
+            -0.0001742349530675473,
+            0.0061272546621196425
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.00024404041343364935,
+          "ci95": [
+            -0.004118994345858396,
+            0.005066986359418123
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.003516165868786364,
+          "ci95": [
+            0.0006611108611863207,
+            0.006315968796221325
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.03372698512905431,
+          "ci95": [
+            0.026394470897341062,
+            0.041106260857345485
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01024853495909625,
+          "ci95": [
+            0.005597389997924931,
+            0.015262551374140189
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.03913879241559798,
+          "ci95": [
+            0.0313492770537243,
+            0.047593883115031765
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0010054439313138541,
+          "ci95": [
+            -0.00014992730216950646,
+            0.0022311646216223646
+          ],
+          "excludes_zero": false
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0008458741258451918,
+          "ci95": [
+            -0.00048736562425123265,
+            0.002276013001594518
+          ],
+          "excludes_zero": false
+        },
+        "wo_weather_ctx": {
+          "point_diff": -0.00037813260687899475,
+          "ci95": [
+            -0.004125461558802883,
+            0.0033226899858380837
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": -0.005699342452183537,
+          "ci95": [
+            -0.010037392552770651,
+            -0.0015542414511876205
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0028755347232690687,
+          "ci95": [
+            -0.00020059462675752618,
+            0.005704858085273978
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.05066320311130698,
+          "ci95": [
+            0.04429763187979224,
+            0.05769643754036686
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01399008363741086,
+          "ci95": [
+            0.00854858308818744,
+            0.01918196623207999
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.05478274333521735,
+          "ci95": [
+            0.04796407990662476,
+            0.06209593103608307
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 3,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 190,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0009578373943600338,
+          "ci95": [
+            -1.1308587844264384e-05,
+            0.0018094435775787004
+          ],
+          "excludes_zero": false
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.001134616164423119,
+          "ci95": [
+            4.901861982140668e-05,
+            0.002173541263569527
+          ],
+          "excludes_zero": true
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0029770154608173005,
+          "ci95": [
+            -0.0003603574738004558,
+            0.00619292390539564
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.00024404041343364935,
+          "ci95": [
+            -0.003797479847599706,
+            0.004544098511389848
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.003516165868786364,
+          "ci95": [
+            0.0005784627943829411,
+            0.005766019783836805
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.03372698512905431,
+          "ci95": [
+            0.02581377436833153,
+            0.041516495351735495
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01024853495909625,
+          "ci95": [
+            0.005492742726138393,
+            0.01468064634778044
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.03913879241559798,
+          "ci95": [
+            0.03097760963200451,
+            0.04633444023496049
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0010054439313138541,
+          "ci95": [
+            -0.0001903558211497812,
+            0.002374675017130676
+          ],
+          "excludes_zero": false
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0008458741258451918,
+          "ci95": [
+            -0.0004913394742731815,
+            0.002305432095129168
+          ],
+          "excludes_zero": false
+        },
+        "wo_weather_ctx": {
+          "point_diff": -0.00037813260687899475,
+          "ci95": [
+            -0.005030795997268517,
+            0.004082394835200456
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": -0.005699342452183537,
+          "ci95": [
+            -0.010180621578067692,
+            -0.0016694577082402504
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0028755347232690687,
+          "ci95": [
+            -0.0006874756603481129,
+            0.005810126087901271
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.05066320311130698,
+          "ci95": [
+            0.043294527309287824,
+            0.05772047380860783
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01399008363741086,
+          "ci95": [
+            0.007244677447829184,
+            0.020583097581531994
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.05478274333521735,
+          "ci95": [
+            0.04726227091277578,
+            0.06115496359218512
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 7,
+      "draws": 2000,
+      "rejected": 7,
+      "rejection_rate": 0.003487792725460887,
+      "calendar_days": 190,
+      "mse_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0009578373943600338,
+          "ci95": [
+            0.00012187615857995187,
+            0.0016957546414195222
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.001134616164423119,
+          "ci95": [
+            -3.4015675134233674e-05,
+            0.0018160317592568827
+          ],
+          "excludes_zero": false
+        },
+        "wo_weather_ctx": {
+          "point_diff": 0.0029770154608173005,
+          "ci95": [
+            -6.447088979881637e-05,
+            0.005547699820834014
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": 0.00024404041343364935,
+          "ci95": [
+            -0.0038975184624424827,
+            0.0035954692645319536
+          ],
+          "excludes_zero": false
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.003516165868786364,
+          "ci95": [
+            0.0005077129477724096,
+            0.005039722040135069
+          ],
+          "excludes_zero": true
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.03372698512905431,
+          "ci95": [
+            0.025007437203450753,
+            0.0398838458564074
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01024853495909625,
+          "ci95": [
+            0.005571777170128646,
+            0.015216640894512759
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.03913879241559798,
+          "ci95": [
+            0.03000322400981224,
+            0.044692827734121504
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_variant_minus_dpf_net": {
+        "wo_polarity": {
+          "point_diff": 0.0010054439313138541,
+          "ci95": [
+            6.438101132189567e-05,
+            0.002356016598763162
+          ],
+          "excludes_zero": true
+        },
+        "wo_learned_weights": {
+          "point_diff": 0.0008458741258451918,
+          "ci95": [
+            -0.0005223386322832944,
+            0.002183259831351578
+          ],
+          "excludes_zero": false
+        },
+        "wo_weather_ctx": {
+          "point_diff": -0.00037813260687899475,
+          "ci95": [
+            -0.004610905126682488,
+            0.004582388243945694
+          ],
+          "excludes_zero": false
+        },
+        "wo_decoupled_bottleneck": {
+          "point_diff": -0.005699342452183537,
+          "ci95": [
+            -0.010743279806693958,
+            -0.002106165047864431
+          ],
+          "excludes_zero": true
+        },
+        "wo_ma25_decomp": {
+          "point_diff": 0.0028755347232690687,
+          "ci95": [
+            -0.0010433534283627109,
+            0.005892268575745056
+          ],
+          "excludes_zero": false
+        },
+        "wo_nonlinearity": {
+          "point_diff": 0.05066320311130698,
+          "ci95": [
+            0.04229061395597598,
+            0.05726950669522604
+          ],
+          "excludes_zero": true
+        },
+        "shallow_concat_mlp": {
+          "point_diff": 0.01399008363741086,
+          "ci95": [
+            0.008033814040196296,
+            0.022330993098912965
+          ],
+          "excludes_zero": true
+        },
+        "pure_affine_core": {
+          "point_diff": 0.05478274333521735,
+          "ci95": [
+            0.04580576847081661,
+            0.061614556114359814
+          ],
+          "excludes_zero": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "env": {
+    "python": "3.9.7",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "cpu": "Intel Core i5-1135G7 @ 2.40GHz",
+    "threads": 1,
+    "timing_protocol": "3 rounds x (20 warmup + 200 reps) median, isolated subprocess RSS"
+  },
+  "records": [
+    {
+      "source": "PVOD",
+      "station": "station00",
+      "dpf_fp32_weights_kb": 34.70703125,
+      "onnx_folded1": {
+        "engine": "onnxruntime 1.19.2",
+        "source": "PVOD",
+        "onnx_file_kb": 34.181640625,
+        "max_abs_diff_vs_pytorch_b1": 1.1920928955078125e-07,
+        "max_abs_diff_vs_pytorch_b64": 7.152557373046875e-07,
+        "rss_before_load_mb": 37.578125,
+        "rss_after_load_mb": 43.2265625,
+        "rss_load_delta_mb": 5.6484375,
+        "rss_after_infer_mb": 43.66015625,
+        "B1": {
+          "med_ms": 0.04500000000007276,
+          "p95_ms": 0.04979999999998874
+        },
+        "B64": {
+          "med_ms": 0.17775000000003205,
+          "p95_ms": 0.3051000000000581
+        }
+      },
+      "lightgbm_16boosters": {
+        "engine": "lightgbm 4.6.0",
+        "source": "PVOD",
+        "station": "station00",
+        "serialized_text_kb": 4878.572265625,
+        "rss_before_load_mb": 79.765625,
+        "rss_after_load_mb": 86.296875,
+        "rss_load_delta_mb": 6.53125,
+        "rss_after_infer_mb": 86.94140625,
+        "B1_pure": {
+          "med_ms": 0.7138000000000977,
+          "p95_ms": 1.4913999999999206
+        },
+        "B64_pure": {
+          "med_ms": 6.423950000000067,
+          "p95_ms": 8.763199999999749
+        },
+        "B1_e2e": {
+          "med_ms": 0.969600000000348,
+          "p95_ms": 1.8190999999996293
+        },
+        "B64_e2e": {
+          "med_ms": 6.131699999999185,
+          "p95_ms": 8.53700000000046
+        }
+      },
+      "dispatch_10k_stations_15m_window": {
+        "n_stations": 10000,
+        "batches_b64": 157,
+        "window_sec": 900.0,
+        "storage_gb": {
+          "dpf_fp32_weights_gb": 0.33099204301834106,
+          "dpf_onnx_gb": 0.3259815275669098,
+          "lgbm_text_gb": 46.52569070458412,
+          "storage_ratio_lgb_over_onnx": 142.72493000399976
+        },
+        "single_core_cpu_forward_sec": {
+          "dpf_onnx_sec": 0.02790675000000503,
+          "dpf_onnx_window_pct": 0.003100750000000559,
+          "lgbm_pure_sec": 1.0085601500000105,
+          "lgbm_pure_window_pct": 0.11206223888889005,
+          "lgbm_e2e_sec": 0.962676899999872,
+          "lgbm_e2e_window_pct": 0.10696409999998578
+        },
+        "speedup_ort_over_lgb_b1_pure": 15.862222222198746,
+        "speedup_ort_over_lgb_b64_pure": 36.140365682131694,
+        "speedup_ort_over_lgb_b64_e2e": 34.496202531634765
+      }
+    },
+    {
+      "source": "SolarDB",
+      "station": "pp1",
+      "dpf_fp32_weights_kb": 39.703125,
+      "onnx_folded1": {
+        "engine": "onnxruntime 1.19.2",
+        "source": "SolarDB",
+        "onnx_file_kb": 39.1787109375,
+        "max_abs_diff_vs_pytorch_b1": 4.76837158203125e-07,
+        "max_abs_diff_vs_pytorch_b64": 4.76837158203125e-07,
+        "rss_before_load_mb": 37.60546875,
+        "rss_after_load_mb": 43.30078125,
+        "rss_load_delta_mb": 5.6953125,
+        "rss_after_infer_mb": 43.74609375,
+        "B1": {
+          "med_ms": 0.030299999999983118,
+          "p95_ms": 0.05939999999998724
+        },
+        "B64": {
+          "med_ms": 0.1577499999999843,
+          "p95_ms": 0.24580000000007374
+        }
+      },
+      "lightgbm_16boosters": {
+        "engine": "lightgbm 4.6.0",
+        "source": "SolarDB",
+        "station": "pp1",
+        "serialized_text_kb": 4742.345703125,
+        "rss_before_load_mb": 93.890625,
+        "rss_after_load_mb": 100.4296875,
+        "rss_load_delta_mb": 6.5390625,
+        "rss_after_infer_mb": 100.80078125,
+        "B1_pure": {
+          "med_ms": 0.7459999999999134,
+          "p95_ms": 1.4700999999999187
+        },
+        "B64_pure": {
+          "med_ms": 5.54834999999998,
+          "p95_ms": 8.277800000000113
+        },
+        "B1_e2e": {
+          "med_ms": 0.9205000000003238,
+          "p95_ms": 1.6075999999998203
+        },
+        "B64_e2e": {
+          "med_ms": 6.23314999999991,
+          "p95_ms": 8.665099999999981
+        }
+      },
+      "dispatch_10k_stations_15m_window": {
+        "n_stations": 10000,
+        "batches_b64": 157,
+        "window_sec": 900.0,
+        "storage_gb": {
+          "dpf_fp32_weights_gb": 0.37863850593566895,
+          "dpf_onnx_gb": 0.3736373037099838,
+          "lgbm_text_gb": 45.226532965898514,
+          "storage_ratio_lgb_over_onnx": 121.04394426580922
+        },
+        "single_core_cpu_forward_sec": {
+          "dpf_onnx_sec": 0.024766749999997534,
+          "dpf_onnx_window_pct": 0.002751861111110837,
+          "lgbm_pure_sec": 0.8710909499999968,
+          "lgbm_pure_window_pct": 0.09678788333333298,
+          "lgbm_e2e_sec": 0.9786045499999858,
+          "lgbm_e2e_window_pct": 0.10873383888888731
+        },
+        "speedup_ort_over_lgb_b1_pure": 24.62046204621548,
+        "speedup_ort_over_lgb_b64_pure": 35.17179080824426,
+        "speedup_ort_over_lgb_b64_e2e": 39.512836767039815
+      }
+    }
+  ]
+}

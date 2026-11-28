@@ -1,0 +1,556 @@
+{
+  "blocks": [
+    {
+      "source": "PVOD",
+      "block_days": 1,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 37,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.0019300221741610502,
+          "ci95": [
+            -0.002329706722051579,
+            0.005978844014227995
+          ],
+          "excludes_zero": false
+        },
+        "tsmixerx": {
+          "point_diff": 0.024572546003408607,
+          "ci95": [
+            0.012437141558511245,
+            0.03828421327230008
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.057984583090117725,
+          "ci95": [
+            0.04616541157357807,
+            0.0720988677545432
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.010762636734260339,
+          "ci95": [
+            0.0031617769404200364,
+            0.019188220236284175
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.013777014713501373,
+          "ci95": [
+            0.008171968860264799,
+            0.019477502308684114
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.003953927267889623,
+          "ci95": [
+            0.0010636426239635523,
+            0.00680540368279946
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.005167191698201762,
+          "ci95": [
+            -0.0003459552273813809,
+            0.010994758042086989
+          ],
+          "excludes_zero": false
+        },
+        "itransformer": {
+          "point_diff": 0.057002004887925395,
+          "ci95": [
+            0.04769278420703137,
+            0.06713284324014128
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.0033155799423545407,
+          "ci95": [
+            -0.0008948756597221857,
+            0.007618152716829438
+          ],
+          "excludes_zero": false
+        },
+        "timemixer": {
+          "point_diff": 0.022784893271017376,
+          "ci95": [
+            0.018841573631629634,
+            0.026775799796074116
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "PVOD",
+      "block_days": 3,
+      "draws": 2000,
+      "rejected": 18,
+      "rejection_rate": 0.008919722497522299,
+      "calendar_days": 37,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.0019300221741610502,
+          "ci95": [
+            -0.003137489314597569,
+            0.006016025454338156
+          ],
+          "excludes_zero": false
+        },
+        "tsmixerx": {
+          "point_diff": 0.024572546003408607,
+          "ci95": [
+            0.007380990285954925,
+            0.0448357923345601
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.057984583090117725,
+          "ci95": [
+            0.04354072938441609,
+            0.07425301614360694
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.010762636734260339,
+          "ci95": [
+            0.0017541451640048645,
+            0.021001098607711006
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.013777014713501373,
+          "ci95": [
+            0.008220318253787613,
+            0.019801587124339614
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.003953927267889623,
+          "ci95": [
+            0.0008593703423205479,
+            0.006506785573779124
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.005167191698201762,
+          "ci95": [
+            -0.001505773650549201,
+            0.012166512307049475
+          ],
+          "excludes_zero": false
+        },
+        "itransformer": {
+          "point_diff": 0.057002004887925395,
+          "ci95": [
+            0.04621965595912218,
+            0.06812490272503456
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.0033155799423545407,
+          "ci95": [
+            -0.0007572834052542921,
+            0.007424863647854942
+          ],
+          "excludes_zero": false
+        },
+        "timemixer": {
+          "point_diff": 0.022784893271017376,
+          "ci95": [
+            0.018761897647557153,
+            0.026973843229105454
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "PVOD",
+      "block_days": 7,
+      "draws": 2000,
+      "rejected": 216,
+      "rejection_rate": 0.09747292418772563,
+      "calendar_days": 37,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.0019300221741610502,
+          "ci95": [
+            -0.003377222617620871,
+            0.005421905986189847
+          ],
+          "excludes_zero": false
+        },
+        "tsmixerx": {
+          "point_diff": 0.024572546003408607,
+          "ci95": [
+            0.0045704944362437066,
+            0.04374000434371256
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.057984583090117725,
+          "ci95": [
+            0.04474016840404089,
+            0.06875891337343458
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.010762636734260339,
+          "ci95": [
+            0.001049106330957266,
+            0.018525487970156268
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.013777014713501373,
+          "ci95": [
+            0.009177024100027074,
+            0.018858279278402876
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.003953927267889623,
+          "ci95": [
+            0.000347854020554262,
+            0.0061680777102046
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.005167191698201762,
+          "ci95": [
+            -0.0035582420054557106,
+            0.012450257964358542
+          ],
+          "excludes_zero": false
+        },
+        "itransformer": {
+          "point_diff": 0.057002004887925395,
+          "ci95": [
+            0.04651939852227273,
+            0.06447522277163135
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.0033155799423545407,
+          "ci95": [
+            -0.0011422938229597465,
+            0.006492258584159052
+          ],
+          "excludes_zero": false
+        },
+        "timemixer": {
+          "point_diff": 0.022784893271017376,
+          "ci95": [
+            0.019021887626351958,
+            0.025991457099646433
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 1,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 190,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.026349471923595685,
+          "ci95": [
+            0.010576530770236554,
+            0.04575340159755741
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.05207598986605702,
+          "ci95": [
+            0.026045294896192474,
+            0.08867709205860419
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.08551624763285642,
+          "ci95": [
+            0.06657128171146176,
+            0.1059574275139834
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.030451617118512714,
+          "ci95": [
+            0.01998782041455706,
+            0.04283175718586273
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.035851642059043565,
+          "ci95": [
+            0.02448694706427296,
+            0.047840159184513446
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.017210046631251308,
+          "ci95": [
+            0.006928443753953763,
+            0.02922956912110405
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.02235170303537623,
+          "ci95": [
+            0.00717839369373233,
+            0.04151113037803708
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.07045778092344504,
+          "ci95": [
+            0.0588284128440018,
+            0.08166990411737934
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.01713232933989564,
+          "ci95": [
+            0.008950002751967364,
+            0.025736323348537024
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.03805029326934675,
+          "ci95": [
+            0.03018435339540834,
+            0.0455753515951082
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 3,
+      "draws": 2000,
+      "rejected": 0,
+      "rejection_rate": 0.0,
+      "calendar_days": 190,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.026349471923595685,
+          "ci95": [
+            0.011327776384287457,
+            0.045161849174522616
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.05207598986605702,
+          "ci95": [
+            0.02570502925329048,
+            0.08477898060295967
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.08551624763285642,
+          "ci95": [
+            0.06512124626809888,
+            0.1015103064262344
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.030451617118512714,
+          "ci95": [
+            0.01745153519606906,
+            0.043864031906987934
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.035851642059043565,
+          "ci95": [
+            0.023777267035240763,
+            0.0457794050409238
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.017210046631251308,
+          "ci95": [
+            0.00844622487764338,
+            0.028251634768182574
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.02235170303537623,
+          "ci95": [
+            0.00508241166735417,
+            0.040152164332070216
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.07045778092344504,
+          "ci95": [
+            0.05723568796168291,
+            0.08213042900352327
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.01713232933989564,
+          "ci95": [
+            0.007651940002944061,
+            0.0259275939862005
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.03805029326934675,
+          "ci95": [
+            0.029397635510135755,
+            0.04584203781987103
+          ],
+          "excludes_zero": true
+        }
+      }
+    },
+    {
+      "source": "SolarDB",
+      "block_days": 7,
+      "draws": 2000,
+      "rejected": 7,
+      "rejection_rate": 0.003487792725460887,
+      "calendar_days": 190,
+      "mse_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.026349471923595685,
+          "ci95": [
+            0.010517938783255685,
+            0.04169738821060373
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.05207598986605702,
+          "ci95": [
+            0.023191289545219585,
+            0.08063900301910443
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.08551624763285642,
+          "ci95": [
+            0.06566013553974806,
+            0.0964096139999937
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.030451617118512714,
+          "ci95": [
+            0.016605979047307085,
+            0.048890288156956896
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.035851642059043565,
+          "ci95": [
+            0.0214283266207295,
+            0.047285768158316185
+          ],
+          "excludes_zero": true
+        }
+      },
+      "mae_z_baseline_minus_dpf_net": {
+        "tide": {
+          "point_diff": 0.017210046631251308,
+          "ci95": [
+            0.007324874293718063,
+            0.02599049564582482
+          ],
+          "excludes_zero": true
+        },
+        "tsmixerx": {
+          "point_diff": 0.02235170303537623,
+          "ci95": [
+            0.00025371030962449627,
+            0.04102314895184844
+          ],
+          "excludes_zero": true
+        },
+        "itransformer": {
+          "point_diff": 0.07045778092344504,
+          "ci95": [
+            0.057819243007710804,
+            0.07964352403036637
+          ],
+          "excludes_zero": true
+        },
+        "cross_unet": {
+          "point_diff": 0.01713232933989564,
+          "ci95": [
+            0.006601843600078726,
+            0.02825708458640855
+          ],
+          "excludes_zero": true
+        },
+        "timemixer": {
+          "point_diff": 0.03805029326934675,
+          "ci95": [
+            0.0278346204637835,
+            0.04730105382224389
+          ],
+          "excludes_zero": true
+        }
+      }
+    }
+  ]
+}

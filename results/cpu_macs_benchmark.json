@@ -1,0 +1,131 @@
+{
+  "dpf_net_local_env": {
+    "cpu_processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "pytorch_version": "1.13.1+cpu",
+    "num_threads": 1,
+    "protocol": "3 blocks x (100 warmup + 500 timed batch-1 FP32 forward passes), median of block medians",
+    "records": [
+      {
+        "source": "PVOD",
+        "model": "dpf_net",
+        "params": 8885,
+        "cpu_b1_latency_ms": 0.3317000000002679,
+        "cpu_b1_p95_ms": 0.6481999999996546,
+        "linear_macs": 48848,
+        "linear_m_macs": 0.048848,
+        "total_macs_with_ma25": 82448,
+        "total_m_macs_with_ma25": 0.082448
+      },
+      {
+        "source": "SolarDB",
+        "model": "dpf_net",
+        "params": 10164,
+        "cpu_b1_latency_ms": 0.32690000000101804,
+        "cpu_b1_p95_ms": 0.5749000000001558,
+        "linear_macs": 47040,
+        "linear_m_macs": 0.04704,
+        "total_macs_with_ma25": 78240,
+        "total_m_macs_with_ma25": 0.07824
+      }
+    ]
+  },
+  "baselines_archived_env": {
+    "note": "Measured earlier under same i5-1135G7 single-thread CPU (PyTorch 1.13.1+cpu); dpf_net also verified on current run.",
+    "cpu_processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "pytorch_version": "1.13.1+cpu",
+    "num_threads": 1,
+    "protocol": "3 blocks x (10 warmup + 50 timed batch-1 FP32 forward passes), median of block medians",
+    "records": [
+      {
+        "source": "PVOD",
+        "model": "tide",
+        "name": "TiDE",
+        "params": 21288,
+        "cpu_b1_latency_ms": 0.4049499999998485,
+        "macs": 65600,
+        "m_macs": 0.0656
+      },
+      {
+        "source": "PVOD",
+        "model": "tsmixerx",
+        "name": "TSMixerX",
+        "params": 9073,
+        "cpu_b1_latency_ms": 0.6082000000000587,
+        "macs": 96000,
+        "m_macs": 0.096
+      },
+      {
+        "source": "PVOD",
+        "model": "itransformer",
+        "name": "iTransformer",
+        "params": 6354448,
+        "cpu_b1_latency_ms": 6.495849999999859,
+        "macs": 134227968,
+        "m_macs": 134.227968
+      },
+      {
+        "source": "PVOD",
+        "model": "cross_unet",
+        "name": "Cross-Unet",
+        "params": 15178115,
+        "cpu_b1_latency_ms": 20.395249999999976,
+        "macs": 378481488,
+        "m_macs": 378.481488
+      },
+      {
+        "source": "PVOD",
+        "model": "timemixer",
+        "name": "TimeMixer",
+        "params": 12748569,
+        "cpu_b1_latency_ms": 69.4587000000002,
+        "macs": 2315014224,
+        "m_macs": 2315.014224
+      },
+      {
+        "source": "SolarDB",
+        "model": "tide",
+        "name": "TiDE",
+        "params": 21360,
+        "cpu_b1_latency_ms": 0.40825000000133116,
+        "macs": 73952,
+        "m_macs": 0.073952
+      },
+      {
+        "source": "SolarDB",
+        "model": "tsmixerx",
+        "name": "TSMixerX",
+        "params": 9361,
+        "cpu_b1_latency_ms": 0.5891499999997052,
+        "macs": 106752,
+        "m_macs": 0.106752
+      },
+      {
+        "source": "SolarDB",
+        "model": "itransformer",
+        "name": "iTransformer",
+        "params": 6354448,
+        "cpu_b1_latency_ms": 6.70049999999911,
+        "macs": 160000000,
+        "m_macs": 160.0
+      },
+      {
+        "source": "SolarDB",
+        "model": "cross_unet",
+        "name": "Cross-Unet",
+        "params": 16781169,
+        "cpu_b1_latency_ms": 22.506899999999774,
+        "macs": 451846800,
+        "m_macs": 451.8468
+      },
+      {
+        "source": "SolarDB",
+        "model": "timemixer",
+        "name": "TimeMixer",
+        "params": 12756797,
+        "cpu_b1_latency_ms": 69.64649999999928,
+        "macs": 2316311696,
+        "m_macs": 2316.311696
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "stations": [
+    {
+      "station": "station00",
+      "window_counts_96_48": [
+        22591,
+        2843,
+        2842
+      ],
+      "window_counts_96_16": [
+        22687,
+        2875,
+        2874
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station01",
+      "window_counts_96_48": [
+        26583,
+        3295,
+        3293
+      ],
+      "window_counts_96_16": [
+        26615,
+        3327,
+        3325
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station02",
+      "window_counts_96_48": [
+        24059,
+        2854,
+        2853
+      ],
+      "window_counts_96_16": [
+        24123,
+        2918,
+        2917
+      ],
+      "delta_test_windows": 64,
+      "test_retention_96_16_pct": 96.33421400264201,
+      "test_retention_96_48_pct": 95.22696929238985
+    },
+    {
+      "station": "station03",
+      "window_counts_96_48": [
+        11607,
+        1423,
+        1421
+      ],
+      "window_counts_96_16": [
+        11639,
+        1455,
+        1453
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station04",
+      "window_counts_96_48": [
+        26583,
+        3295,
+        3293
+      ],
+      "window_counts_96_16": [
+        26615,
+        3327,
+        3325
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station05",
+      "window_counts_96_48": [
+        7613,
+        924,
+        922
+      ],
+      "window_counts_96_16": [
+        7645,
+        956,
+        954
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station06",
+      "window_counts_96_48": [
+        24168,
+        2921,
+        3063
+      ],
+      "window_counts_96_16": [
+        24328,
+        2985,
+        3095
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station07",
+      "window_counts_96_48": [
+        26056,
+        3247,
+        3245
+      ],
+      "window_counts_96_16": [
+        26120,
+        3279,
+        3277
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station08",
+      "window_counts_96_48": [
+        26210,
+        3265,
+        3265
+      ],
+      "window_counts_96_16": [
+        26274,
+        3297,
+        3297
+      ],
+      "delta_test_windows": 32,
+      "test_retention_96_16_pct": 100.0,
+      "test_retention_96_48_pct": 100.0
+    },
+    {
+      "station": "station09",
+      "window_counts_96_48": [
+        19001,
+        2383,
+        2095
+      ],
+      "window_counts_96_16": [
+        19097,
+        2415,
+        2191
+      ],
+      "delta_test_windows": 96,
+      "test_retention_96_16_pct": 90.79983423124742,
+      "test_retention_96_48_pct": 87.98824023519529
+    }
+  ]
+}

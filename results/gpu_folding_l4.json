@@ -1,0 +1,211 @@
+{
+  "gpu_name": "NVIDIA L4",
+  "dtype": "bfloat16",
+  "allow_tf32": false,
+  "records": [
+    {
+      "source": "PVOD",
+      "variant": "dpf_net_unfolded",
+      "fp32_max_diff": 0.0,
+      "bf16_max_diff": 0.0,
+      "b1_med_ms": 0.981224499810196,
+      "b1_p95_ms": 1.0043180009233765,
+      "b1_throughput_sps": 1019.13476497319,
+      "b1_peak_mem_mb": 8.5849609375,
+      "b64_med_ms": 1.0244790009892313,
+      "b64_p95_ms": 1.0499199997866526,
+      "b64_throughput_sps": 62470.777769189954,
+      "b64_peak_mem_mb": 9.9453125,
+      "b1_speedup_vs_unfolded": 1.0,
+      "b64_speedup_vs_unfolded": 1.0
+    },
+    {
+      "source": "PVOD",
+      "variant": "dpf_net_folded_1",
+      "fp32_max_diff": 2.384185791015625e-07,
+      "bf16_max_diff": 0.0078125,
+      "b1_med_ms": 0.7531609999205102,
+      "b1_p95_ms": 0.7707349996053381,
+      "b1_throughput_sps": 1327.7373630678455,
+      "b1_peak_mem_mb": 8.57080078125,
+      "b64_med_ms": 0.7845705004001502,
+      "b64_p95_ms": 0.8103689997369656,
+      "b64_throughput_sps": 81573.29388163133,
+      "b64_peak_mem_mb": 9.25830078125,
+      "b1_speedup_vs_unfolded": 1.3028084299555553,
+      "b64_speedup_vs_unfolded": 1.3057832284883537
+    },
+    {
+      "source": "PVOD",
+      "variant": "dpf_net_folded_2proj",
+      "fp32_max_diff": 3.5762786865234375e-07,
+      "bf16_max_diff": 0.0078125,
+      "b1_med_ms": 0.7741504996374715,
+      "b1_p95_ms": 0.8002969989320263,
+      "b1_throughput_sps": 1291.7384933140158,
+      "b1_peak_mem_mb": 8.5712890625,
+      "b64_med_ms": 0.829724000141141,
+      "b64_p95_ms": 0.8800400009931764,
+      "b64_throughput_sps": 77134.0831277789,
+      "b64_peak_mem_mb": 9.2275390625,
+      "b1_speedup_vs_unfolded": 1.2674854569876213,
+      "b64_speedup_vs_unfolded": 1.2347226316401132
+    },
+    {
+      "source": "SolarDB",
+      "variant": "dpf_net_unfolded",
+      "fp32_max_diff": 0.0,
+      "bf16_max_diff": 0.0,
+      "b1_med_ms": 0.9811870004341472,
+      "b1_p95_ms": 1.0064489997603232,
+      "b1_throughput_sps": 1019.1737146512628,
+      "b1_peak_mem_mb": 8.58740234375,
+      "b64_med_ms": 1.0602209995340672,
+      "b64_p95_ms": 1.271249999263091,
+      "b64_throughput_sps": 60364.77303140187,
+      "b64_peak_mem_mb": 9.8681640625,
+      "b1_speedup_vs_unfolded": 1.0,
+      "b64_speedup_vs_unfolded": 1.0
+    },
+    {
+      "source": "SolarDB",
+      "variant": "dpf_net_folded_1",
+      "fp32_max_diff": 2.384185791015625e-07,
+      "bf16_max_diff": 0.0078125,
+      "b1_med_ms": 0.7681534998482675,
+      "b1_p95_ms": 0.7899319989519427,
+      "b1_throughput_sps": 1301.8231384710593,
+      "b1_peak_mem_mb": 8.57421875,
+      "b64_med_ms": 0.81234650042461,
+      "b64_p95_ms": 0.8671439991303487,
+      "b64_throughput_sps": 78784.11486545148,
+      "b64_peak_mem_mb": 9.22998046875,
+      "b1_speedup_vs_unfolded": 1.277331940332186,
+      "b64_speedup_vs_unfolded": 1.3051339532821207
+    },
+    {
+      "source": "SolarDB",
+      "variant": "dpf_net_folded_2proj",
+      "fp32_max_diff": 2.384185791015625e-07,
+      "bf16_max_diff": 0.0078125,
+      "b1_med_ms": 0.7876179997765576,
+      "b1_p95_ms": 0.8193949997803429,
+      "b1_throughput_sps": 1269.6510240798127,
+      "b1_peak_mem_mb": 8.57470703125,
+      "b64_med_ms": 0.8139355004459503,
+      "b64_p95_ms": 0.8403960000578081,
+      "b64_throughput_sps": 78630.30911532276,
+      "b64_peak_mem_mb": 9.201171875,
+      "b1_speedup_vs_unfolded": 1.2457650799150146,
+      "b64_speedup_vs_unfolded": 1.3025860144362527
+    }
+  ],
+  "cpu_reference": {
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "torch_version": "1.13.1+cpu",
+    "num_threads": 1,
+    "protocol": "3 blocks x (20 warmup + 200 forward passes), median of block medians (FP32)",
+    "by_source": {
+      "PVOD": {
+        "parity": {
+          "fp64_folded1_max_abs_diff": 8.881784197001252e-16,
+          "fp64_folded2proj_max_abs_diff": 8.326672684688674e-16,
+          "fp32_folded1_max_abs_diff": 4.76837158203125e-07,
+          "fp32_folded2proj_max_abs_diff": 4.76837158203125e-07
+        },
+        "macs": {
+          "unfolded_linear_macs": 48848,
+          "unfolded_total_macs": 82448,
+          "folded1_total_macs": 27344,
+          "folded2proj_total_macs": 9952
+        },
+        "latency_cpu": {
+          "B1": {
+            "unfolded": {
+              "med_ms": 0.2949999999999342,
+              "p95_ms": 0.5230999999996655,
+              "speedup_vs_unfolded": 1.0
+            },
+            "folded_1": {
+              "med_ms": 0.1777499999997545,
+              "p95_ms": 0.3390000000003113,
+              "speedup_vs_unfolded": 1.659634317864088
+            },
+            "folded_2proj": {
+              "med_ms": 0.20354999999971923,
+              "p95_ms": 0.40049999999958175,
+              "speedup_vs_unfolded": 1.4492753623205163
+            }
+          },
+          "B64": {
+            "unfolded": {
+              "med_ms": 1.7575499999997746,
+              "p95_ms": 2.7802000000001215,
+              "speedup_vs_unfolded": 1.0
+            },
+            "folded_1": {
+              "med_ms": 0.37010000000003984,
+              "p95_ms": 0.6496000000000279,
+              "speedup_vs_unfolded": 4.74885166171193
+            },
+            "folded_2proj": {
+              "med_ms": 0.5322000000003158,
+              "p95_ms": 0.9937000000004304,
+              "speedup_vs_unfolded": 3.302423900786794
+            }
+          }
+        }
+      },
+      "SolarDB": {
+        "parity": {
+          "fp64_folded1_max_abs_diff": 7.216449660063518e-16,
+          "fp64_folded2proj_max_abs_diff": 8.881784197001252e-16,
+          "fp32_folded1_max_abs_diff": 4.172325134277344e-07,
+          "fp32_folded2proj_max_abs_diff": 3.5762786865234375e-07
+        },
+        "macs": {
+          "unfolded_linear_macs": 47040,
+          "unfolded_total_macs": 78240,
+          "folded1_total_macs": 27072,
+          "folded2proj_total_macs": 11136
+        },
+        "latency_cpu": {
+          "B1": {
+            "unfolded": {
+              "med_ms": 0.3396500000008018,
+              "p95_ms": 0.7011000000005652,
+              "speedup_vs_unfolded": 1.0
+            },
+            "folded_1": {
+              "med_ms": 0.20080000000000098,
+              "p95_ms": 0.38170000000015136,
+              "speedup_vs_unfolded": 1.6914840637490047
+            },
+            "folded_2proj": {
+              "med_ms": 0.21299999999957464,
+              "p95_ms": 0.3428000000003095,
+              "speedup_vs_unfolded": 1.594600938974085
+            }
+          },
+          "B64": {
+            "unfolded": {
+              "med_ms": 1.6785000000005823,
+              "p95_ms": 2.825600000001316,
+              "speedup_vs_unfolded": 1.0
+            },
+            "folded_1": {
+              "med_ms": 0.36990000000081125,
+              "p95_ms": 0.590400000000102,
+              "speedup_vs_unfolded": 4.5377128953687516
+            },
+            "folded_2proj": {
+              "med_ms": 0.5734500000000864,
+              "p95_ms": 1.192299999999591,
+              "speedup_vs_unfolded": 2.9270206644002608
+            }
+          }
+        }
+      }
+    }
+  }
+}
