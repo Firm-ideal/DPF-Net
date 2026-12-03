@@ -43,9 +43,11 @@ dpf_net_release/
 pip install -r requirements.txt
 ```
 
-## Quick Verification (No External Dataset Required)
+## Scope & Quick Verification (No External Dataset Required)
 
-Verify exact parameter counts (`8,885` / `10,164` and all ablations), `FP64` exact equivalence of `FoldedDPFNet1` and `FoldedDPFNet2Proj` (`max_abs_diff < 1e-14`), and MAC counts:
+This repository and the companion supplementary archive (`dpf_net_epsr_release.zip`) provide the reference PyTorch implementation, zero-data parameter and FP64 affine-folding unit tests, synthetic-input conformal and ramp evaluation utilities (`scripts/eval_conformal_ramps.py`), exported Folded-1 ONNX models, training/benchmark scripts, and 23 verified machine-readable experiment summary JSON files under `results/`. Raw and preprocessed `.npz` station datasets are **not** bundled here; re-running full model training or dataset-level ONNX vs. LightGBM latency benchmarks requires downloading and preprocessing the public PVOD and SolarDB datasets listed below.
+
+Verify exact parameter counts (`8,885` / `10,164` and all ablations), `FP64` exact equivalence of `FoldedDPFNet1` and `FoldedDPFNet2Proj` (`max_abs_diff < 1e-14`), and MAC counts without external data:
 
 ```bash
 python scripts/verify_model_and_folding.py
