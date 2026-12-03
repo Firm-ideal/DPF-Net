@@ -4,12 +4,12 @@ Official code and verified experiment summaries for **DPF-Net** (*Decoupled Proj
 
 ## Key Architectural & Empirical Highlights
 
-- **Compact Decoupled Architecture**: Combines shared 25-point replicate-edge moving-average (`MA25`) decomposition, prediction-space projection ($96 \to 16$), an isolated power–NWP affine core + 64-dim GELU residual, and a signed channel-polarity weather context branch routed through an 8-dim decoupled bottleneck (`8,885` params on PVOD; `10,164` params on SolarDB).
-- **Strong Accuracy vs. Capacity Trade-off**:
-  - **SolarDB** (hourly-updated high-uncertainty NWP, 3 core + 5 extended stations): Macro $\mathrm{MSE}_z = 0.1370$ (`nRMSE = 6.92%`, `Skill_24h = +36.67%`), outperforming TiDE (`h=16`/`h=64`), TSMixerX, iTransformer, Cross-Unet, TimeMixer, full-information Ridge, and MLP baselines, and remaining the top neural model across 5-station and 4-fold causal rolling evaluations.
-  - **PVOD** (daily once-initialized WRF, 10 stations): Competitive with `TiDE (h=16)` (`0.1511` vs. `0.1531`, `nRMSE = 7.69%`, `Skill_24h = +39.50%`) with less than half the parameters (`8,885` vs. `21,288`) and ~1.8× NVIDIA L4 throughput; under **no-LMD (pure NWP, $C=8, F=7$)** distributed conditions, macro $\mathrm{MSE}_z$ increases by only `+1.04%` (`0.1527` vs. TiDE `0.1546`, `5/10` station wins).
-- **Probabilistic Intervals & NWP Perturbation Robustness**: Achieves the lowest daytime `nWinkler` score across all four 80%/90% horizon-wise Split Conformal settings against `TiDE (h=16)` and `LightGBM` (`36.35%/47.87%` on PVOD; `32.83%/41.67%` on SolarDB), and stays below clean TiDE on SolarDB even under $\sigma=0.3$ Gaussian NWP noise or $\pm 30\text{ min}$ phase shifts.
-- **Exact Inference-Time Affine Folding (`Folded-1`) & ONNX Deployment**: Algebraically folds `MA25` into a single `96 -> 16` linear map (`FP64` max diff $\le 8.88 \times 10^{-16}$). Single-thread CPU `onnxruntime` inference achieves **0.16–0.18 ms** at Batch-64 (**35.17–36.14×** faster than 16-booster `LightGBM` pure forward), **34.2–39.2 KB** ONNX footprint (**43.7 MB** process RSS), and **0.025–0.028 s** single-core forward time for **10,000 stations** (0.0028%–0.0031% of a 15-minute dispatch window).
+- **Compact Decoupled Architecture**: Combines shared 25-point replicate-edge moving-average (`MA25`) decomposition, prediction-space projection ($96 \to 16$), an isolated power–NWP affine core + 64-unit GELU hidden residual, and a signed historical weather context branch routed through an 8-unit bottleneck (`8,885` params on PVOD; `10,164` params on SolarDB).
+- **Regime-Dependent Accuracy vs. Capacity**:
+  - **SolarDB** (hourly-updated NWP, 3 core + 5 extended stations): Macro $\mathrm{MSE}_z = 0.1370$ (`nRMSE = 6.92%`, `Skill_24h = +36.67%`), cutting $\mathrm{MSE}_z$ by 16.13%–38.43% relative to five primary neural baselines (`TiDE (h=16)`, `TSMixerX`, `iTransformer`, `Cross-Unet`, `TimeMixer`) and outperforming `TiDE (h=64)` and full-information Ridge/MLP controls, while remaining the top neural model in 5-station and 4-fold retrospective rolling evaluations.
+  - **PVOD** (daily-initialized WRF, 10 stations): Matches compact `TiDE (h=16)` (`0.1511` vs. `0.1531`, `nRMSE = 7.69%`, `Skill_24h = +39.50%`) with fewer than half the parameters (`8,885` vs. `21,288`) and ~1.8× NVIDIA L4 throughput (with compact TiDE slightly ahead under `96+16` window filtering and 4-fold rolling). When all six on-site meteorological sensors are removed (`C=8, F=7`, retaining historical AC power telemetry), macro $\mathrm{MSE}_z$ increases by `+1.04%` (`0.1527` vs. TiDE `0.1546`, `5/10` station wins).
+- **Retrospective Conformal Intervals & NWP Perturbations**: In retrospective daytime Split Conformal evaluation (80%/90% nominal coverage), achieves the lowest `nWinkler` score across all four benchmark settings against `TiDE (h=16)` and `LightGBM` (`36.35%/47.87%` on PVOD with ~3 pp empirical under-coverage; `32.83%/41.67%` on SolarDB), while LightGBM leads in 1-h ramp F1. On SolarDB, perturbed $\mathrm{MSE}_z$ (`0.1403–0.1499`) stays below unperturbed TiDE even under $\sigma=0.3$ Gaussian NWP noise or $\pm 30\text{ min}$ phase shifts.
+- **Exact Inference-Time Affine Folding (`Folded-1`) & ONNX Efficiency**: Algebraically folds `MA25` into a single `96 -> 16` linear projection (`FP64` max discrepancy $\le 8.88 \times 10^{-16}$). Single-thread CPU `onnxruntime` inference on a representative plant model achieves **0.158–0.178 ms** at Batch-64 (**35.17–36.14×** faster than 16-booster `LightGBM` pure forward passes) with **34.2–39.2 KiB** ONNX files and **43.7 MiB** post-inference process RSS (compared with 86.9–100.8 MiB for LightGBM).
 
 ## Repository Structure
 
@@ -23,13 +23,13 @@ dpf_net_release/
 │   ├── verify_model_and_folding.py    # Zero-data check: param counts, FP64 folding equivalence, MACs
 │   ├── eval_conformal_ramps.py        # Standalone float64 daytime Split Conformal & ramp/tail metrics
 │   ├── export_onnx.py                 # Export Folded-1 DPF-Net to ONNX (opset 14, dynamic batch)
-│   ├── run_colab_p1_p2_revision.py    # Full-info baselines, polarity weights, sensitivity, Solar5, causal rolling
+│   ├── run_colab_p1_p2_revision.py    # Full-info baselines, polarity weights, sensitivity, Solar5, rolling
 │   ├── run_colab_epsr_supplement.py   # Daytime Split Conformal (80%/90%), No-LMD PVOD, future-NWP perturbations
 │   ├── run_epsr_local_ramps_and_tails.py # 15m/1h ramp event POD/FAR/F1 and daytime P95/P99 tail errors
-│   └── run_epsr_onnx_and_budget.py    # Single-thread ONNX vs LightGBM latency, RSS memory & 10k-station budget
+│   └── run_epsr_onnx_and_budget.py    # Single-thread ONNX vs LightGBM latency, RSS memory & throughput scaling
 ├── exported_onnx/
-│   ├── dpf_folded1_pvod.onnx          # Exported Folded-1 ONNX graph (PVOD: C=14, F=7, 34.2 KB)
-│   ├── dpf_folded1_solardb.onnx       # Exported Folded-1 ONNX graph (SolarDB: C=13, F=12, 39.2 KB)
+│   ├── dpf_folded1_pvod.onnx          # Exported Folded-1 ONNX graph (PVOD: C=14, F=7, 34.2 KiB)
+│   ├── dpf_folded1_solardb.onnx       # Exported Folded-1 ONNX graph (SolarDB: C=13, F=12, 39.2 KiB)
 │   └── export_manifest.json           # ONNX export & PyTorch numerical parity manifest
 ├── results/                           # Verified machine-readable JSON summaries across all experiments (23 files)
 ├── requirements.txt
@@ -68,5 +68,5 @@ Place the preprocessed `.npz` / `.json` station bundles under `prepared/{PVOD,So
 
 ## Contact & License
 
-- **Author**: Shuang Xiong (Liaoning Petrochemical University), `xiongshuang@stu.ldpu.edu.cn`
+- **Author**: Shuang Xiong (School of Artificial Intelligence and Software, Liaoning Petrochemical University), `xiongshuang@stu.lnpu.edu.cn`
 - **License**: Released under the [MIT License](LICENSE).
