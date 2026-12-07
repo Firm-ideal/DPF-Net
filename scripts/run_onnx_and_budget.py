@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EPSR Task 5 (Zero-GPU, Local CPU):
+"""Task 5 (Zero-GPU, Local CPU):
 Measure single-thread ONNX Runtime latency, file footprint, and isolated child-process
 RSS memory vs LightGBM (16 boosters) on PVOD/station00 and SolarDB/pp1, then compute
 the 10,000-station 15-min (900s) regional dispatch engineering budget.
@@ -282,10 +282,10 @@ def main() -> int:
         },
         "records": records,
     }
-    out_path = RESULTS / "epsr_onnx_and_budget.json"
+    out_path = RESULTS / "onnx_and_budget.json"
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
-    print("\n=== EPSR Task 5: ONNX Runtime vs LightGBM Single-Thread CPU & 10,000-Station Budget ===")
+    print("\n=== Task 5: ONNX Runtime vs LightGBM Single-Thread CPU & 10,000-Station Budget ===")
     for r in records:
         o = r["onnx_folded1"]
         l = r["lightgbm_16boosters"]

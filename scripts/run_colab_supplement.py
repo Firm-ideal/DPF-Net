@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Self-Contained Colab NVIDIA L4 EPSR Supplement Runner:
+"""Self-Contained Colab NVIDIA L4 Supplement Runner:
   Part A (Task 4b + Task 7b):
     - Re-run main DPF-Net, TiDE(h=16), and LightGBM across all 13 main stations x 3 seeds,
-      saving BOTH validation & test predictions in /content/out_epsr_local.
+      saving BOTH validation & test predictions in /content/out_supplement_local.
     - Compute horizon-wise (h=1..16) daytime Split Conformal Prediction intervals (80% & 90%):
       PICP(%), PINAW(%), nWinkler(%) in float64 (PVOD 9 cap-ok excl. station04; SolarDB 3 stns).
     - Zero-retraining future-NWP perturbation test on trained DPF-Net & TiDE(h=16):
@@ -456,7 +456,7 @@ def _get_station_gpu(spec: Dict[str, Any], use_ma: bool) -> Dict[str, Any]:
     return entry
 
 
-def train_eval_epsr_worker(task: Dict[str, Any]) -> Dict[str, Any]:
+def train_eval_supplement_worker(task: Dict[str, Any]) -> Dict[str, Any]:
     install_runtime_shims()
     torch.set_num_threads(1)
     torch.backends.cuda.matmul.allow_tf32 = False
@@ -644,7 +644,7 @@ def run_gpu_batch(tasks: List[Dict[str, Any]], workers: int, label: str) -> List
     ctx = mp.get_context("spawn")
     results: List[Dict[str, Any]] = []
     with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
-        futs = [pool.submit(train_eval_epsr_worker, t) for t in tasks]
+        futs = [pool.submit(train_eval_supplement_worker, t) for t in tasks]
         for idx, fut in enumerate(as_completed(futs), 1):
             r = fut.result()
             results.append(r)
@@ -874,9 +874,9 @@ def ensure_local_zip(zip_path: Path, local_zip: Path, extract_dir: Path, sentine
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--bundle-zip", type=Path, default=Path("/content/drive/MyDrive/TSF_colab/povd_h16_lr4h_bundle.zip"))
-    parser.add_argument("--drive-out", type=Path, default=Path("/content/drive/MyDrive/TSF_colab/out_epsr_supplement"))
-    parser.add_argument("--local-root", type=Path, default=Path("/content/prepared_epsr_local"))
-    parser.add_argument("--local-out", type=Path, default=Path("/content/out_epsr_local"))
+    parser.add_argument("--drive-out", type=Path, default=Path("/content/drive/MyDrive/TSF_colab/out_supplement"))
+    parser.add_argument("--local-root", type=Path, default=Path("/content/prepared_supplement_local"))
+    parser.add_argument("--local-out", type=Path, default=Path("/content/out_supplement_local"))
     parser.add_argument("--workers", type=int, default=None)
     parser.add_argument("--parts", type=str, default="all", help="A, B, or all")
     args = parser.parse_args()
@@ -887,7 +887,7 @@ def main() -> int:
     wanted = {"A", "B"} if args.parts.lower() == "all" else {x.strip().upper() for x in args.parts.split(",") if x.strip()}
 
     t_all = time.perf_counter()
-    main_root = ensure_local_zip(args.bundle_zip, Path("/content/bundle_epsr_local.zip"), args.local_root, "PVOD/station00.json")
+    main_root = ensure_local_zip(args.bundle_zip, Path("/content/bundle_supplement_local.zip"), args.local_root, "PVOD/station00.json")
     main_prep = next(main_root.rglob("PVOD/station00.json")).parent.parent
     upstream_dir = next(main_root.rglob("upstream/tide.py")).parent
     args.local_out.mkdir(parents=True, exist_ok=True)
@@ -1129,7 +1129,7 @@ def main() -> int:
 
     # Build readable REPORT.md
     rlines = [
-        "# DPF-Net EPSR Supplement Experiments Report (Colab NVIDIA L4)",
+        "# DPF-Net Supplement Experiments Report (Colab NVIDIA L4)",
         "",
         f"- Wall time: **{env_info['total_wall_seconds']:.1f}s** (`workers={workers}`)",
         f"- GPU: `{env_info['gpu_name']}` | PyTorch `{env_info['torch_version']}`",
@@ -1170,12 +1170,12 @@ def main() -> int:
         rlines.append(f"\n- DPF-Net vs TiDE 3-day CI (TiDE - DPF): `[{ci['ci95'][0]:+.4f}, {ci['ci95'][1]:+.4f}]` | DPF station wins: `{nl['dpf_wins_vs_tide_stations']}/10`")
 
     report_md = "\n".join(rlines) + "\n"
-    atomic_json(args.local_out / "epsr_supplement_summary.json", summary_out)
+    atomic_json(args.local_out / "supplement_summary.json", summary_out)
     atomic_json(args.local_out / "neural_records.json", {"records": all_neural_records})
     atomic_json(args.local_out / "lgbm_records.json", {"records": lgbm_records})
     (args.local_out / "REPORT.md").write_text(report_md, encoding="utf-8")
 
-    local_zip = args.local_out.parent / "outputs_epsr_supplement_light.zip"
+    local_zip = args.local_out.parent / "outputs_supplement_light.zip"
     zip_cnt = 0
     with zipfile.ZipFile(local_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for p in sorted(args.local_out.rglob("*")):
@@ -1183,9 +1183,9 @@ def main() -> int:
                 zf.write(p, p.relative_to(args.local_out))
                 zip_cnt += 1
 
-    for fn in ("epsr_supplement_summary.json", "neural_records.json", "lgbm_records.json", "REPORT.md"):
+    for fn in ("supplement_summary.json", "neural_records.json", "lgbm_records.json", "REPORT.md"):
         shutil.copy2(args.local_out / fn, args.drive_out / fn)
-    drive_zip = args.drive_out / "outputs_epsr_supplement_light.zip"
+    drive_zip = args.drive_out / "outputs_supplement_light.zip"
     shutil.copy2(local_zip, drive_zip)
 
     print("\n" + report_md, flush=True)

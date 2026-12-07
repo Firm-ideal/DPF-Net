@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EPSR Task 4a (Zero-Retraining, Pure Local NumPy):
+"""Task 4a (Zero-Retraining, Pure Local NumPy):
 Compute 15-min (10% P_cap) and 1-hour (15% P_cap) ramp event detection metrics
 (POD, FAR, CSI, F1) and pure-daytime tail errors (Day_nAE_P95%, Day_nAE_P99%)
 in float64 across DPF-Net, TiDE(h=16), Cross-Unet, and LightGBM on PVOD (9 cap-ok
@@ -213,13 +213,13 @@ def main() -> int:
                 }
             out["by_source"][src] = src_res
 
-    out_path = RESULTS / "epsr_ramps_and_tails.json"
+    out_path = RESULTS / "ramps_and_tails.json"
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
     def _fmt(v: Any) -> str:
         return "—" if v is None else f"{v:.2f}"
 
-    print("\n=== EPSR Task 4a: Ramp Events & Daytime Tail Errors (float64, clip0) ===")
+    print("\n=== Task 4a: Ramp Events & Daytime Tail Errors (float64, clip0) ===")
     print("| Dataset | Model | 15m POD/FAR/F1(%) | 1h POD/FAR/F1(%) | Day nMAE(%) | Day P95(%) | Day P99(%) |")
     print("|---|---|---|---|---:|---:|---:|")
     for src in SOURCES:

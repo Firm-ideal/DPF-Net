@@ -24,9 +24,9 @@ dpf_net_release/
 │   ├── eval_conformal_ramps.py        # Standalone float64 daytime Split Conformal & ramp/tail metrics
 │   ├── export_onnx.py                 # Export Folded-1 DPF-Net to ONNX (opset 14, dynamic batch)
 │   ├── run_colab_p1_p2_revision.py    # Full-info baselines, polarity weights, sensitivity, Solar5, rolling
-│   ├── run_colab_epsr_supplement.py   # Daytime Split Conformal (80%/90%), No-LMD PVOD, future-NWP perturbations
-│   ├── run_epsr_local_ramps_and_tails.py # 15m/1h ramp event POD/FAR/F1 and daytime P95/P99 tail errors
-│   └── run_epsr_onnx_and_budget.py    # Single-thread ONNX vs LightGBM latency, RSS memory & throughput scaling
+│   ├── run_colab_supplement.py   # Daytime Split Conformal (80%/90%), No-LMD PVOD, future-NWP perturbations
+│   ├── run_local_ramps_and_tails.py # 15m/1h ramp event POD/FAR/F1 and daytime P95/P99 tail errors
+│   └── run_onnx_and_budget.py    # Single-thread ONNX vs LightGBM latency, RSS memory & throughput scaling
 ├── exported_onnx/
 │   ├── dpf_folded1_pvod.onnx          # Exported Folded-1 ONNX graph (PVOD: C=14, F=7, 34.2 KiB)
 │   ├── dpf_folded1_solardb.onnx       # Exported Folded-1 ONNX graph (SolarDB: C=13, F=12, 39.2 KiB)
@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 ## Scope & Quick Verification (No External Dataset Required)
 
-This repository and the companion supplementary archive (`dpf_net_epsr_release.zip`) provide the reference PyTorch implementation, zero-data parameter and FP64 affine-folding unit tests, synthetic-input conformal and ramp evaluation utilities (`scripts/eval_conformal_ramps.py`), exported Folded-1 ONNX models, reference training/benchmark scripts, and 23 verified machine-readable experiment summary JSON files under `results/`. The zero-data folding verification (`scripts/verify_model_and_folding.py`) and synthetic-input conformal/ramp checks run standalone; the full training and dataset-level ONNX vs. LightGBM latency runners (`scripts/run_colab_*.py`, `scripts/run_epsr_onnx_and_budget.py`) are provided as reference source code that depend on the original project directory layout, preprocessed `.npz` station inputs, and helper feature modules not bundled here (downloading the public PVOD and SolarDB datasets alone is not sufficient to run those benchmark scripts without recreating the preprocessing pipeline and directory layout).
+This repository and the companion supplementary archive (`dpf_net_release.zip`) provide the reference PyTorch implementation, zero-data parameter and FP64 affine-folding unit tests, synthetic-input conformal and ramp evaluation utilities (`scripts/eval_conformal_ramps.py`), exported Folded-1 ONNX models, reference training/benchmark scripts, and 23 verified machine-readable experiment summary JSON files under `results/`. The zero-data folding verification (`scripts/verify_model_and_folding.py`) and synthetic-input conformal/ramp checks run standalone; the full training and dataset-level ONNX vs. LightGBM latency runners (`scripts/run_colab_*.py`, `scripts/run_onnx_and_budget.py`) are provided as reference source code that depend on the original project directory layout, preprocessed `.npz` station inputs, and helper feature modules not bundled here (downloading the public PVOD and SolarDB datasets alone is not sufficient to run those benchmark scripts without recreating the preprocessing pipeline and directory layout).
 
 Verify exact parameter counts (`8,885` / `10,164` and all ablations), `FP64` exact equivalence of `FoldedDPFNet1` and `FoldedDPFNet2Proj` (`max_abs_diff < 1e-14`), and MAC counts without external data:
 
