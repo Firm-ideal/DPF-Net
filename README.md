@@ -70,5 +70,5 @@ Place the preprocessed `.npz` / `.json` station bundles under `prepared/{PVOD,So
 
 ## Contact & License
 
-- **Author**: Shuang Xiong (School of Artificial Intelligence and Software, Liaoning Petrochemical University), `xiongshuang@stu.lnpu.edu.cn`
+- **Authors**: Shuang Xiong (`xiongshuang@stu.lnpu.edu.cn`) and Xiaohong Wang\* (`wangxiaohong@lnpu.edu.cn`, corresponding author), School of Artificial Intelligence and Software, Liaoning Petrochemical University.
 - **License**: Released under the [MIT License](LICENSE).
