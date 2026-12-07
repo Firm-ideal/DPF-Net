@@ -2,18 +2,18 @@
   {
     "source": "PVOD",
     "station": "station00",
-    "onnx_path": "E:\\TSF\\povd-project\\dpf_net_clean\\results\\onnx\\dpf_folded1_pvod.onnx",
+    "onnx_path": "exported_onnx/dpf_folded1_pvod.onnx",
     "onnx_file_kb": 34.181640625,
-    "ref_path": "E:\\TSF\\povd-project\\dpf_net_clean\\results\\onnx\\dpf_folded1_pvod_ref.npz",
+    "ref_path": "results/onnx/dpf_folded1_pvod_ref.npz",
     "hist_ch": 14,
     "fut_ch": 7
   },
   {
     "source": "SolarDB",
     "station": "pp1",
-    "onnx_path": "E:\\TSF\\povd-project\\dpf_net_clean\\results\\onnx\\dpf_folded1_solardb.onnx",
+    "onnx_path": "exported_onnx/dpf_folded1_solardb.onnx",
     "onnx_file_kb": 39.1787109375,
-    "ref_path": "E:\\TSF\\povd-project\\dpf_net_clean\\results\\onnx\\dpf_folded1_solardb_ref.npz",
+    "ref_path": "results/onnx/dpf_folded1_solardb_ref.npz",
     "hist_ch": 13,
     "fut_ch": 12
   }

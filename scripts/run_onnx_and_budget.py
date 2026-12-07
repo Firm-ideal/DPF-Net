@@ -3,7 +3,7 @@
 Measure single-thread ONNX Runtime latency, file footprint, and isolated child-process
 RSS memory vs LightGBM (16 boosters) on PVOD/station00 and SolarDB/pp1, then compute
 the 10,000-station 15-min (900s) regional dispatch engineering budget.
-Runs under D:\\Python\\python.exe (Python 3.9 + onnxruntime + lightgbm + psutil).
+Tested with Python 3.9 + onnxruntime + lightgbm + psutil.
 """
 from __future__ import annotations
 
